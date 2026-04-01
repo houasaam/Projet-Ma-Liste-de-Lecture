@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Liste de Lecture</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 Ma Liste de Lecture</h1>
+        <p>Bienvenue sur mon espace dédié aux livres. Suivez mes lectures en cours et mes coups de cœur.</p>
+    </header>
+
+    <main>
+
+        <div class="stats">
+            <div class="stat-item"><span>12</span> Livres lus</div>
+            <div class="stat-item"><span>3</span> En cours</div>
+            <div class="stat-item"><span>45</span> Objectif annuel</div>
+            <div class="stat-item"><span>8</span> Favoris</div>
+        </div>
+
+        <div class="filters">
+            <button class="active">Tous</button>
+            <button>Fiction</button>
+            <button>Science</button>
+            <button>Philosophie</button>
+            <button>Histoire</button>
+        </div>
+
+        <section class="en-cours">
+            <h2>📖 Lectures en cours</h2>
+            <div class="book-grid">
+
+                <div class="book-card card-philo">
+                    <div class="book-badge">🔖 En cours</div>
+                    <div class="book-content">
+                        <h3>L'Alchimiste</h3>
+                        <p class="author">Paulo Coelho</p>
+                        <p class="description">Un conte philosophique sur la poursuite de ses rêves et la légende personnelle.</p>
+                        <div class="page-counter">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 65%;"></div>
+                            </div>
+                            <span>Page 120 sur 185</span>
+                        </div>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+
+                <div class="book-card card-science">
+                    <div class="book-badge">🔖 En cours</div>
+                    <div class="book-content">
+                        <h3>Une brève histoire du temps</h3>
+                        <p class="author">Stephen Hawking</p>
+                        <p class="description">Un voyage fascinant à travers les mystères de l'univers et du cosmos.</p>
+                        <div class="page-counter">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 40%;"></div>
+                            </div>
+                            <span>Page 84 sur 212</span>
+                        </div>
+                        <div class="rating">⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+
+                <div class="book-card card-fiction">
+                    <div class="book-badge">🔖 En cours</div>
+                    <div class="book-content">
+                        <h3>Le Petit Prince</h3>
+                        <p class="author">Antoine de Saint-Exupéry</p>
+                        <p class="description">Un chef-d'œuvre poétique sur l'amitié, l'amour et le sens de la vie.</p>
+                        <div class="page-counter">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 80%;"></div>
+                            </div>
+                            <span>Page 72 sur 93</span>
+                        </div>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="deja-lus">
+            <h2>✅ Déjà lus</h2>
+            <div class="book-grid">
+
+                <div class="book-card card-fiction">
+                    <div class="book-badge">✔ Lu</div>
+                    <div class="book-content">
+                        <h3>1984</h3>
+                        <p class="author">George Orwell</p>
+                        <p class="description">Une dystopie glaçante sur le totalitarisme et la surveillance de masse.</p>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+
+                <div class="book-card card-philo">
+                    <div class="book-badge">✔ Lu</div>
+                    <div class="book-content">
+                        <h3>Ainsi parlait Zarathoustra</h3>
+                        <p class="author">Friedrich Nietzsche</p>
+                        <p class="description">La philosophie de Nietzsche à travers les discours du sage Zarathoustra.</p>
+                        <div class="rating">⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+
+                <div class="book-card card-science">
+                    <div class="book-badge">✔ Lu</div>
+                    <div class="book-content">
+                        <h3>Sapiens</h3>
+                        <p class="author">Yuval Noah Harari</p>
+                        <p class="description">L'histoire de l'humanité depuis les premiers humains jusqu'à nos jours.</p>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+
+                <div class="book-card card-histoire">
+                    <div class="book-badge">✔ Lu</div>
+                    <div class="book-content">
+                        <h3>Le Nom de la Rose</h3>
+                        <p class="author">Umberto Eco</p>
+                        <p class="description">Un roman policier médiéval riche en mystères et en érudition.</p>
+                        <div class="rating">⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="a-lire">
+            <h2>🌟 Ma liste de souhaits</h2>
+            <div class="book-grid">
+
+                <div class="book-card card-souhait">
+                    <div class="book-badge">📌 À lire</div>
+                    <div class="book-content">
+                        <h3>Dune</h3>
+                        <p class="author">Frank Herbert</p>
+                        <p class="description">Une épopée de science-fiction dans un univers désertique fascinant.</p>
+                        <div class="rating">🔖 Dans ma liste</div>
+                    </div>
+                </div>
+
+                <div class="book-card card-souhait">
+                    <div class="book-badge">📌 À lire</div>
+                    <div class="book-content">
+                        <h3>Les Misérables</h3>
+                        <p class="author">Victor Hugo</p>
+                        <p class="description">Un roman monumental sur la justice, la rédemption et la société française.</p>
+                        <div class="rating">🔖 Dans ma liste</div>
+                    </div>
+                </div>
+
+                <div class="book-card card-souhait">
+                    <div class="book-badge">📌 À lire</div>
+                    <div class="book-content">
+                        <h3>Atomic Habits</h3>
+                        <p class="author">James Clear</p>
+                        <p class="description">Comment de petites habitudes peuvent transformer radicalement votre vie.</p>
+                        <div class="rating">🔖 Dans ma liste</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>📚 Projet réalisé par Houssam Nasrallah Dahmani  — 2026 | Ma Liste de Lecture</p>
+        <a href="https://www.instagram.com/houssam_nasrallah_dahmani/" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24"><path fill="currentColor" d="M16 7a1 1 0 1 1 2 0a1 1 0 0 1-2 0"/><path fill="currentColor" fill-rule="evenodd" d="M12 7.25a4.75 4.75 0 1 0 0 9.5a4.75 4.75 0 0 0 0-9.5M8.75 12a3.25 3.25 0 1 1 6.5 0a3.25 3.25 0 0 1-6.5 0" clip-rule="evenodd"/><path fill="currentColor" fill-rule="evenodd" d="M17.258 2.833a47.7 47.7 0 0 0-10.516 0c-2.012.225-3.637 1.81-3.873 3.832a46 46 0 0 0 0 10.67c.236 2.022 1.86 3.607 3.873 3.832a47.8 47.8 0 0 0 10.516 0c2.012-.225 3.637-1.81 3.873-3.832a46 46 0 0 0 0-10.67c-.236-2.022-1.86-3.607-3.873-3.832m-10.35 1.49a46.2 46.2 0 0 1 10.184 0c1.33.15 2.395 1.199 2.55 2.517a44.4 44.4 0 0 1 0 10.32a2.89 2.89 0 0 1-2.55 2.516a46.2 46.2 0 0 1-10.184 0a2.89 2.89 0 0 1-2.55-2.516a44.4 44.4 0 0 1 0-10.32a2.89 2.89 0 0 1 2.55-2.516" clip-rule="evenodd"/></svg></a>
+        <a href="https://www.facebook.com/houssam.dahmani.104" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24"><path fill="currentColor" d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95"/></svg></a>
+        <a href="https://web.whatsapp.com/" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2c-5.46 0-9.91 4.45-9.91 9.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91c0-2.65-1.03-5.14-2.9-7.01m-7.01 15.24c-1.48 0-2.93-.4-4.2-1.15l-.3-.18l-3.12.82l.83-3.04l-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24c2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c.02 4.54-3.68 8.23-8.22 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81c-.23-.08-.39-.12-.56.12c-.17.25-.64.81-.78.97c-.14.17-.29.19-.54.06c-.25-.12-1.05-.39-1.99-1.23c-.74-.66-1.23-1.47-1.38-1.72c-.14-.25-.02-.38.11-.51c.11-.11.25-.29.37-.43s.17-.25.25-.41c.08-.17.04-.31-.02-.43s-.56-1.34-.76-1.84c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31c-.22.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74c.59.26 1.05.41 1.41.52c.59.19 1.13.16 1.56.1c.48-.07 1.47-.6 1.67-1.18c.21-.58.21-1.07.14-1.18s-.22-.16-.47-.28"/></svg></a>
+    </footer>
+
+
+</body>
+</html>
